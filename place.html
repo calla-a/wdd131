@@ -12,8 +12,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto:wght@400;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles/place.css">
-    <link rel="stylesheet" href="styles/place-large" media="min-width: 800px">
-    <script src="scripts/temples.js" defer></script>
+    <link rel="stylesheet" href="styles/place-large.css" media="(min-width: 800px)">
+    <script src="scripts/place.js" defer></script>
 </head>
 
 <body>
@@ -23,7 +23,7 @@
     <main>
         <div class="hero">
             <picture>
-                <source srcset="images/guateamala-large.webp" media="(min-width: 800px)">
+                <source srcset="images/guatemala-large.webp" media="(min-width: 800px)">
                 <img src="images/guatemala-small.webp" alt="Atitlan Lake" width="800" height="1067">
             </picture>
         </div>
@@ -33,11 +33,11 @@
             <dl>
                 <dt>Area:</dt>
                 <dd>108,889 sq km</dd>
-                
-                <dt>Population:</dt>
-                <dd>18,3858,430</dd>
 
-                <dt>Capital</dt>
+                <dt>Population:</dt>
+                <dd>18,358,430</dd>
+
+                <dt>Capital:</dt>
                 <dd>Guatemala City</dd>
 
                 <dt>Languages:</dt>
@@ -56,7 +56,30 @@
                 <dd>.gt</dd>
             </dl>
         </section>
+
+        <section class="card weather">
+            <h2>Weather</h2>
+            <img src="images/partly-cloudy.svg" alt="Weather Icon" class="weather-icon" width="64" height="64">
+            <dl>
+                <dt>Temperature:</dt>
+                <dd><span id="temp">10</span> &deg;C</dd>
+
+                <dt>Conditions:</dt>
+                <dd>Partly Cloudy</dd>
+
+                <dt>Wind:</dt>
+                <dd><span id="wind">5</span> km/h</dd>
+
+                <dt>Wind Chill:</dt>
+                <dd><span id="windchill">N/A</span></dd>
+            </dl>
+        </section>
     </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> | Raul Rosales | Guatemala</p>
+        <p id="lastModified"></p>
+    </footer>
 </body>
 
 </html>
