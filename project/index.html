@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temple of Time | A Legend of Zelda Fan Page</title>
+    <meta name="description"
+        content="WDD 131 Dynamic Web Fundamentals - Final Project - Temple of Time: A The Legend Of Zelda Fan Page.">
+    <meta name="author" content="Raul Rosales">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lato:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/temple.css">
+    <script src="scripts/temple.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <img src="images/logo.png" alt="Temple of Time Logo" width="180" height="75">
+        </a>
+        <button id="nav-btn" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="games.html">Top Games</a></li>
+                <li><a href="dungeons.html">Top Dungeons</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h1>Temple of Time</h1>
+            <p>Welcome, Hylians, to the Temple of Time. Legend says this sacred hall is a gateway through time that only
+                the hero chosen by the Master Sword can awaken. Here, beyond the Pedestal of Time and the echo of
+                ancient Sheikah craft, we are going to explore which <em>Zelda</em> games and dungeons stand out as my
+                favorites—and why. From clever puzzle mechanics and pacing to unforgettable atmosphere and exploration,
+                this hub is all about looking closely at what makes a <em>Zelda</em> adventure truly click.</p>
+        </section>
+
+        <section class="top-pick">
+            <h2>Top Games</h2>
+            <img src="images/tloz.webp" alt="The Legend of Zelda titles"
+                width="700" height="500" loading="lazy">
+            <p>Discover the <em>Zelda</em> titles that stood out most for their atmosphere, progression, and gameplay
+                feel. From riding across wide open spaces to unlocking mechanics that change how you explore, see which
+                journeys made the biggest impact.</p>
+            <a href="games.html" class="btn-link">See Top Games</a>
+        </section>
+
+        <section class="top-pick flipped">
+            <h2>Top Dungeons</h2>
+            <img src="images/tlozd.webp"
+                alt="The Legend of Zelda dungeons" width="700" height="500"
+                loading="lazy">
+            <p>Step into the temples and labyrinths with the smartest puzzle mechanics, room flow, and boss payoffs.
+                Find out which dungeons tested my problem-solving the most—and kept me hooked until the end.</p>
+            <a href="dungeons.html" class="btn-link">See Top Dungeons</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year">2026</span> | Temple of Time &mdash; Raul Rosales</p>
+        <p><a href="references.html">References &amp; Image Credits</a></p>
+    </footer>
+</body>
+
+</html>
